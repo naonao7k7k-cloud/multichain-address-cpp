@@ -1,0 +1,3 @@
+@PACKAGE_INIT@
+include("${CMAKE_CURRENT_LIST_DIR}/multichain-address-cppTargets.cmake")
+check_required_components(multichain-address-cpp)
