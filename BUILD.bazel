@@ -1,0 +1,8 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
+
+cc_library(
+    name = "multichain_address_cpp",
+    hdrs = ["include/multichain/address_validator.hpp"],
+    includes = ["include"],
+    visibility = ["//visibility:public"],
+)
